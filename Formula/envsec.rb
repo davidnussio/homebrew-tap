@@ -1,28 +1,28 @@
 class Envsec < Formula
   desc "Secure environment secrets management using native OS credential stores"
   homepage "https://github.com/davidnussio/envsec"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/davidnussio/envsec/releases/download/v1.2.0/envsec-darwin-arm64.tar.gz"
-      sha256 "0d4ceaaaa94628dc8f36b237d2719991a7fe425c00267361defd3bddce985b27"
+      url "https://github.com/davidnussio/envsec/releases/download/v1.3.0/envsec-darwin-arm64.tar.gz"
+      sha256 "7bb27a923babb3fd1e294bc286425949258acbb636067957b8b1c44526af8a33"
     end
     on_intel do
-      url "https://github.com/davidnussio/envsec/releases/download/v1.2.0/envsec-darwin-x64.tar.gz"
-      sha256 "355d7f8ca7667a2900e45cb2060e5b2749f9e8b5b75d2bbde825e44517db039b"
+      url "https://github.com/davidnussio/envsec/releases/download/v1.3.0/envsec-darwin-x64.tar.gz"
+      sha256 "7575ac4576295f54a95aae6fcf4bd8f6768da5a23fc4e1a893995777aafad681"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/davidnussio/envsec/releases/download/v1.2.0/envsec-linux-arm64.tar.gz"
-      sha256 "c0de7e5d6f1bbecaa9df1020e715645132073c8b7a68e535fcaa74415ec9d0ee"
+      url "https://github.com/davidnussio/envsec/releases/download/v1.3.0/envsec-linux-arm64.tar.gz"
+      sha256 "d60d67fd9509087d927d0b5484f1b2521be017b00d02e6eb37e0b7df5b4a9b8a"
     end
     on_intel do
-      url "https://github.com/davidnussio/envsec/releases/download/v1.2.0/envsec-linux-x64.tar.gz"
-      sha256 "9b851bdd7fd9c5c4742794c9f6d8a7db76e0a9c7d7aa50b68616357024075197"
+      url "https://github.com/davidnussio/envsec/releases/download/v1.3.0/envsec-linux-x64.tar.gz"
+      sha256 "b75ccf5aee35a0d84dfa09c559a7fa2e6959c92148d423fe70a4f159b7a27bd2"
     end
   end
 
