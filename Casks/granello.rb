@@ -1,6 +1,6 @@
 cask "granello" do
-  version "0.2.38"
-  sha256 "0ee0f2931a1a95e91de8bb32a7a9b534b1f7646b40aadc38995332b7220a4178"
+  version "0.2.39"
+  sha256 "e0fc5a1f082a897d73c12ec98c313a1e90ef1d4c410841d3d6f83b6885e632a7"
 
   url "https://github.com/davidnussio/granello/releases/download/v#{version}/Granello-#{version}-macOS-arm64.dmg"
   name "Granello"
