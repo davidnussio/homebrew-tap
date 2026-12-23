@@ -1,25 +1,25 @@
 class Lazyjq < Formula
   desc "A lazygit-style terminal UI to explore JSON with jq"
   homepage "https://github.com/davidnussio/lazyjq"
-  version "0.4.1"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/davidnussio/lazyjq/releases/download/v0.4.1/lazyjq-aarch64-apple-darwin.tar.xz"
-      sha256 "38c105b91b4cf36113c882e695f91e1e7b13e00af29a7e0b01ef6b837d518984"
+      url "https://github.com/davidnussio/lazyjq/releases/download/v0.5.0/lazyjq-aarch64-apple-darwin.tar.xz"
+      sha256 "11813cc234d1fa85e5a585f880d667bccecc20e4222d6194f47bd88e73118b60"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/davidnussio/lazyjq/releases/download/v0.4.1/lazyjq-x86_64-apple-darwin.tar.xz"
-      sha256 "45a892c9e97883c38c30afdc4c8896877b4a421fb31fe7739c9604768a0d8a0b"
+      url "https://github.com/davidnussio/lazyjq/releases/download/v0.5.0/lazyjq-x86_64-apple-darwin.tar.xz"
+      sha256 "2250602a12b686506b43ac3b65daa93a4087a8e823ddd274657c03e16c4c744b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/davidnussio/lazyjq/releases/download/v0.4.1/lazyjq-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "78d9b5907a46993c8fcccfb11ccbcdb56cb6ec7d561ed638952cec59f792e752"
+      url "https://github.com/davidnussio/lazyjq/releases/download/v0.5.0/lazyjq-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "502e04d9b33d77e4b05b07d173d175a27ce42ecf6bd33407f8dae8d4c0b3b397"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/davidnussio/lazyjq/releases/download/v0.4.1/lazyjq-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0ef4704e588a072504326961abf0e328661ce003183d5967bc72509ba6d75786"
+      url "https://github.com/davidnussio/lazyjq/releases/download/v0.5.0/lazyjq-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "876803f95e63352ed2c409d4edbce9cdcbb8af32b83235126e2aab5abf3731ac"
     end
   end
   license "MIT"
